@@ -1,5 +1,5 @@
 ---
-title: cyb.money
+title: $CYB
 tags: cyber, cyb, cybernomics
 alias: the repository of CYB
 icon: "🔵"
@@ -20,7 +20,7 @@ CYB is the third coin and arrives last. PUSSY is the canary, BOOT is the bootloa
 | [site/](site/) | [cyb.money](https://cyb.money): one page, static, no build |
 | [docs/](docs/) | the history of the promise, the economy of CYB, what can be run today |
 
-The layout is the standard of a network repository, cybernode [`specs/network.md`](https://github.com/cyberia-to/cybernode/blob/main/specs/network.md). The twins are [BOOT](https://github.com/cyberia-to/BOOT) and [PUSSY](https://github.com/cyberia-to/PUSSY). The repository carries the site's name because GitHub reads `CYB` and `cyb` as one name, and [cyb](https://github.com/cyberia-to/cyb) is the browser.
+The layout is the standard of a network repository, cybernode [`specs/network.md`](https://github.com/cyberia-to/cybernode/blob/main/specs/network.md). The twins are [.BOOT](https://github.com/cyberia-to/.BOOT) and [.PUSSY](https://github.com/cyberia-to/.PUSSY). The repository is `.CYB`: the dot stands for the sigil of $CYB, as in `.BOOT` and `.PUSSY`, and keeps the name apart from [cyb](https://github.com/cyberia-to/cyb), the browser.
 
 ## CYB in numbers
 

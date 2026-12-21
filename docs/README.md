@@ -8,4 +8,4 @@ Elsewhere:
 
 - [CYB](https://cyber.page/cyber/$cyb/): the full text of the proposal, with its charts
 - [cybernode](https://github.com/cyberia-to/cybernode): the node, its specifications and the standard of this repository
-- [BOOT](https://github.com/cyberia-to/BOOT) and [PUSSY](https://github.com/cyberia-to/PUSSY): the twins
+- [.BOOT](https://github.com/cyberia-to/.BOOT) and [.PUSSY](https://github.com/cyberia-to/.PUSSY): the twins

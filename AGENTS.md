@@ -1,8 +1,8 @@
-# AGENTS.md — cyb.money
+# AGENTS.md — .CYB
 
 > the doctrine of the home is `~/cyber/AGENTS.md`; it applies here first.
 
-this repository is one product: CYB, the root money of cyber, with its network's definition, its genesis and its site. it holds no code of a node and no client. its layout is the standard of cybernode `specs/network.md`; the twins are `BOOT` and `PUSSY`. the repository is named after the site because GitHub reads `CYB` and `cyb` as one name and `cyb` is the browser.
+this repository is one product: CYB, the root money of cyber, with its network's definition, its genesis and its site. it holds no code of a node and no client. its layout is the standard of cybernode `specs/network.md`; the twins are `.BOOT` and `.PUSSY`. the repository is `.CYB`: the dot stands for the sigil of $CYB and keeps the name apart from `cyb`, the browser.
 
 ## what lives here
 
