@@ -29,6 +29,6 @@ pussy first, as the canary; bostrom, the bootloader; cyber last. The two elder n
 
 ## this repository
 
-CYB is a product of its own with a site of its own, [cyb.money](https://cyb.money), and this repository, cyb.money, is its home since 2026-11-22: the network's definition, the rules of its genesis and the site. The repository cyber stays the graph of the protocol, the network of networks, and carries the client `cyber`.
+CYB is a product of its own with a site of its own, [cyb.money](https://cyb.money), and this repository, .CYB, is its home since 2026-11-22: the network's definition, the rules of its genesis and the site. The repository cyber stays the graph of the protocol, the network of networks, and carries the client `cyber`.
 
-More of the road: the history of [bostrom](https://github.com/cyberia-to/BOOT/blob/main/docs/history.md) and of [pussy](https://github.com/cyberia-to/PUSSY/blob/main/docs/history.md).
+More of the road: the history of [bostrom](https://github.com/cyberia-to/.BOOT/blob/main/docs/history.md) and of [pussy](https://github.com/cyberia-to/.PUSSY/blob/main/docs/history.md).
