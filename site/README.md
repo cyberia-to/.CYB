@@ -18,8 +18,10 @@ Measured on 2026-12-21: the page cyb.money serves, `site/index.html` at origin's
 A site goes live from origin by the machine, never from a working tree: the engine is the apparatus's project [deploy](https://github.com/cyberia-to/apparatus/blob/master/projects/deploy.md), which is accepted and not built yet. Until it runs, the same act by hand, from a clean export of origin's head:
 
 ```sh
+git fetch origin
+rm -rf /tmp/cyb-site && mkdir -p /tmp/cyb-site
 git archive origin/main site | tar -x -C /tmp/cyb-site
-rsync -azc --exclude README.md --rsync-path "sudo -u cyber rsync" /tmp/cyb-site/site/ front-primary:/var/www/html/money-landing/
+rsync -azc --delete --exclude README.md --rsync-path "sudo -u cyber rsync" /tmp/cyb-site/site/ front-primary:/var/www/html/money-landing/
 ```
 
 and then `curl -s https://cyb.money/ | shasum -a 256` equals `git show origin/main:site/index.html | shasum -a 256`.
